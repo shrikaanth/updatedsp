@@ -16,6 +16,20 @@ This is a modern, professional website for Dr. Santosh Patidar, a business coach
 - **`portrait-1.jpg`** - Portrait image used in event section
 - **`stage-1.jpg` to `stage-6.jpg`** - Stage performance images
 - **`full-1.jpg`, `full-2.jpg`** - Full-body images for gallery
+- **`1761142048887.mp4`** - Hero section background video
+
+## Feature Mapping
+
+| Feature | File Location | Description |
+| --- | --- | --- |
+| Hero background video | `index.html`, `styles.css`, `1761142048887.mp4` | Autoplaying, muted video loop with overlay for clarity and particle canvas layered above |
+| Particle canvas | `index.html`, `script.js` | Interactive glow particle system behind hero content |
+| Hero text animation | `index.html`, `script.js` | Character and word reveal animation for hero headline and subtitle |
+| Navigation bar | `index.html`, `styles.css` | Sticky navigation with responsive collapsible menu |
+| Services focus grid | `index.html`, `styles.css` | Responsive pill grid highlighting service areas |
+| Gallery | `index.html`, `styles.css`, `script.js` | Animated Ken Burns style gallery grid |
+| Events card | `index.html`, `styles.css` | Highlighted upcoming event with CTA buttons |
+| Testimonials | `index.html`, `styles.css` | Three-column testimonial cards with responsive layout |
 
 ## Key Features
 
@@ -95,6 +109,7 @@ This is a modern, professional website for Dr. Santosh Patidar, a business coach
 - Professional content structure
 - Modern UI/UX design
 - Performance optimized
+- Smooth scrolling configured with Lenis helper classes
 
 ## Setup Instructions
 1. Open `index.html` in a modern web browser
