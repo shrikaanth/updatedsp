@@ -1,10 +1,58 @@
-
-// Smooth scroll (Lenis)
-const lenis = new Lenis({ lerp: 0.1, wheelMultiplier: 1.1 });
-function raf(t){ lenis.raf(t); requestAnimationFrame(raf) } requestAnimationFrame(raf);
-
 // GSAP + ScrollTrigger setup
 gsap.registerPlugin(ScrollTrigger);
+
+// Smooth scroll (Lenis)
+let lenis = null;
+
+if (typeof Lenis !== 'undefined') {
+  lenis = new Lenis({
+    lerp: 0.08,
+    wheelMultiplier: 0.9,
+    smoothTouch: true,
+    touchMultiplier: 1.1
+  });
+
+  const updateLenis = (time) => {
+    lenis.raf(time * 1000);
+  };
+
+  gsap.ticker.add(updateLenis);
+  gsap.ticker.lagSmoothing(0);
+
+  lenis.on('scroll', () => {
+    ScrollTrigger.update();
+  });
+
+  ScrollTrigger.scrollerProxy(document.body, {
+    scrollTop(value) {
+      if (lenis) {
+        if (arguments.length) {
+          lenis.scrollTo(value, { immediate: true });
+        }
+        const current = lenis.scroll;
+        return typeof current === 'number' ? current : window.scrollY || window.pageYOffset;
+      }
+      return window.scrollY || window.pageYOffset;
+    },
+    getBoundingClientRect() {
+      return {
+        top: 0,
+        left: 0,
+        width: window.innerWidth,
+        height: window.innerHeight
+      };
+    },
+    pinType: document.body.style.transform ? 'transform' : 'fixed'
+  });
+
+  ScrollTrigger.addEventListener('refresh', () => {
+    lenis?.resize();
+  });
+
+  ScrollTrigger.refresh();
+} else {
+  console.warn('Lenis library not found; falling back to native scrolling.');
+}
 
 // Enhanced Magnetic button with better performance
 document.querySelectorAll('.btn').forEach((btn)=>{

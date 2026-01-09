@@ -86,14 +86,24 @@
     </nav>
   </header>
 
-  <section class="hero about-hero">
+  <section class="hero">
+    <video class="hero-video" autoplay loop muted playsinline preload="auto" aria-hidden="true">
+      <source src="1763755271294.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <canvas id="bgCanvas" class="bgCanvas"></canvas>
     <div class="container inner">
       <div>
-        <h1 class="h1">Guiding Visionaries. Shaping Leaders. Strategic Business Mentor.</h1>
-        <p class="sub">Dr. Santosh Patidar is a renowned Business Coach, Growth Strategist, and Motivational Speaker with a proven track record of transforming lives and businesses.</p>
+        <div class="kicker">Trusted by Millions</div>
+        <h1 class="h1">Believe in your vision <br>when the world hesitates.</h1>
+        <p class="sub">Trusted by professionals, entrepreneurs, and students across India.</p>
+        <div class="hero-cta">
+          <a href="index.html#contact" class="btn"><span class="spark"></span> Start Now</a>
+          <a href="index.html#events" class="btn ghost">Next Event →</a>
+        </div>
       </div>
       <div class="hero-figure">
-        <img src="assets/portrait-1.jpg" alt="Dr. Santosh Patidar portrait"/>
+        <!-- <img src="assets/hero-cutout.png" alt="Dr. Santosh Patidar speaking on stage"/> -->
       </div>
     </div>
   </section>
@@ -168,7 +178,7 @@
   </section>
 
   <footer>
-    © <span id="y"></span> Dr. Santosh Patidar. All rights reserved. Made with ❤️ by The Technogen.
+    © <span id="y"></span> Dr. Santosh Patidar. All rights reserved. 
   </footer>
 
   <script>document.getElementById('y').textContent = new Date().getFullYear();</script>

@@ -16,20 +16,23 @@ This is a modern, professional website for Dr. Santosh Patidar, a business coach
 - **`portrait-1.jpg`** - Portrait image used in event section
 - **`stage-1.jpg` to `stage-6.jpg`** - Stage performance images
 - **`full-1.jpg`, `full-2.jpg`** - Full-body images for gallery
-- **`1761142048887.mp4`** - Hero section background video
+- **`1761142048887.mp4`** - Home page hero section background video
+- **`1763755271294.mp4`** - About page hero section background video
 
 ## Feature Mapping
 
 | Feature | File Location | Description |
 | --- | --- | --- |
-| Hero background video | `index.html`, `styles.css`, `1761142048887.mp4` | Autoplaying, muted video loop with overlay for clarity and particle canvas layered above |
+| Hero background videos | `index.html`, `about.html`, `styles.css`, `about.css`, `1761142048887.mp4`, `1763755271294.mp4` | Autoplaying, muted video loops with overlay for clarity and particle canvas layered above |
 | Particle canvas | `index.html`, `script.js` | Interactive glow particle system behind hero content |
 | Hero text animation | `index.html`, `script.js` | Character and word reveal animation for hero headline and subtitle |
+| About hero image slider | `about.html`, `about.css`, `about.js` | Two-column hero with rotating highlight images cycling every 5 seconds |
 | Navigation bar | `index.html`, `styles.css` | Sticky navigation with responsive collapsible menu |
 | Services focus grid | `index.html`, `styles.css` | Responsive pill grid highlighting service areas |
 | Gallery | `index.html`, `styles.css`, `script.js` | Animated Ken Burns style gallery grid |
 | Events card | `index.html`, `styles.css` | Highlighted upcoming event with CTA buttons |
-| Testimonials | `index.html`, `styles.css` | Three-column testimonial cards with responsive layout |
+| Testimonial slider | `index.html`, `styles.css` | Single-review carousel with image, rating, and bordered card layout |
+| Mentor hero highlight | `index.html`, `styles.css` | Full-width featured image spotlight with hover interaction |
 
 ## Key Features
 
@@ -56,7 +59,7 @@ This is a modern, professional website for Dr. Santosh Patidar, a business coach
 - **Services Grid**: 8 key service areas as pills
 - **Gallery**: 6 images showcasing Dr. Patidar's work
 - **Events**: Featured event with booking functionality
-- **Testimonials**: 3 client testimonials
+- **Testimonials**: Carousel slider showcasing client reviews with ratings
 - **Final CTA**: Call-to-action for engagement
 
 ## Technical Implementation
@@ -110,6 +113,21 @@ This is a modern, professional website for Dr. Santosh Patidar, a business coach
 - Modern UI/UX design
 - Performance optimized
 - Smooth scrolling configured with Lenis helper classes
+- Lenis and ScrollTrigger now synced to prevent scroll stalls
+- Hero intro section now showcases a full-width featured image
+
+## Recent Updates
+- 2025-11-22: Synced About page hero with Index hero design using dedicated video (`about.html`, `about.css`, `about.js`, `1763755271294.mp4`).
+- 2025-11-21: Added rotating image slider to About hero section for multi-image highlights (`about.html`, `about.css`, `about.js`).
+- 2025-11-18: Fixed testimonial carousel visibility issues and set 5s slide interval (`index.html`, `styles.css`).
+- 2025-11-18: Enlarged testimonial carousel cards for more spacious layout (`styles.css`).
+- 2025-11-18: Converted testimonial section into single-slide carousel with white background and reviewer imagery (`index.html`, `styles.css`).
+- 2025-11-17: Adjusted About section feature image to remain top-centered within its tile (`styles.css`).
+- 2025-11-17: Refined About section tile to display full image without cropping while maintaining consistent sizing (`styles.css`).
+- 2025-11-17: Tuned About section tile dimensions to match image proportions without letterboxing (`styles.css`).
+- 2025-11-17: Restyled About section with light theme and icon-enhanced service pills (`index.html`, `styles.css`).
+- 2025-11-17: Rebuilt “Ignite Your Potential” section with narrative content, proof points, and lead magnet CTA (`index.html`, `styles.css`).
+- 2025-11-17: Added hero image and converted Ignite section to light two-column layout with refreshed styling (`index.html`, `styles.css`).
 
 ## Setup Instructions
 1. Open `index.html` in a modern web browser
