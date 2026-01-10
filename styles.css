@@ -489,14 +489,43 @@ h6 {
 
 /* Reviews */
 .section-reviews {
-  background: #fff;
-  color: #000;
+  background: #FFFFFF;
+  color: #000000;
+  border: none;
+  box-shadow: none;
+}
+
+.section-reviews .sec-heading {
+  color: #000000;
+}
+
+.section-reviews .sec-heading::after {
+  background: var(--gold-primary);
 }
 
 .section-reviews .carousel {
   max-width: 800px;
   margin: 0 auto;
   padding: 20px 0;
+  border: none;
+}
+
+.section-reviews .carousel-indicators {
+  bottom: -10px;
+}
+
+.section-reviews .carousel-indicators button {
+  background-color: #ccc;
+  border: none;
+}
+
+.section-reviews .carousel-indicators button.active {
+  background-color: var(--gold-primary);
+}
+
+.section-reviews .carousel-control-prev-icon,
+.section-reviews .carousel-control-next-icon {
+  filter: invert(1) grayscale(100);
 }
 
 .review-card {
@@ -505,11 +534,9 @@ h6 {
   margin: 0 auto;
   padding: 40px;
   border: none;
-  /* Removed border ("black thing") */
   background: transparent;
+  box-shadow: none;
 }
-
-/* Avatar Removed */
 
 .review-text {
   font-family: var(--font-serif);
@@ -517,6 +544,7 @@ h6 {
   font-style: italic;
   margin-bottom: 20px;
   line-height: 1.4;
+  color: #000000;
 }
 
 .reviewer-name {
@@ -524,6 +552,7 @@ h6 {
   text-transform: uppercase;
   letter-spacing: 1px;
   font-size: 0.9rem;
+  color: #333333;
 }
 
 .review-stars {
@@ -536,14 +565,12 @@ h6 {
 /* Final CTA - Restored with Gradient */
 .final-cta {
   padding: 120px 0;
-  /* Restored the gradient from the original premium design */
   background: radial-gradient(600px 300px at 20% 0%, rgba(194, 31, 48, .35), transparent 60%), radial-gradient(800px 400px at 80% 100%, rgba(242, 210, 75, .3), transparent 60%), #0a0a0c;
   text-align: center;
   position: relative;
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  margin-top: 150px;
-  /* ADEQUATE SPACING INCREASED */
+  border-top: none;
+  margin-top: 0;
 }
 
 /* Cleaner, no blur overlay needed with this nice gradient */
@@ -578,6 +605,42 @@ footer {
 
 /* Responsive */
 @media (max-width: 991px) {
+  .header {
+    padding: 15px 0;
+  }
+
+  .header.scrolled {
+    padding: 10px 0;
+  }
+
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+
+  .navbar-collapse {
+    background: rgba(5, 5, 5, 0.95);
+    backdrop-filter: blur(20px);
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: var(--glass-border);
+  }
+
+  .navbar-nav {
+    gap: 0 !important;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .navbar-nav .nav-item:last-child .btn {
+    margin-top: 15px;
+    width: 100%;
+    text-align: center;
+  }
+
   .ignite-layout {
     grid-template-columns: 1fr;
   }
@@ -594,5 +657,316 @@ footer {
   .event-card img {
     margin-top: 20px;
     max-width: 100%;
+  }
+
+  .section {
+    padding: 80px 0;
+  }
+
+  .sec-heading {
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  .final-cta {
+    padding: 80px 0;
+  }
+
+  .review-text {
+    font-size: 1.25rem;
+  }
+}
+
+/* Mobile (max-width: 767px) */
+@media (max-width: 767px) {
+  .hero {
+    min-height: 85vh;
+    padding-top: 80px;
+  }
+
+  .hero .inner {
+    padding: 0 15px;
+  }
+
+  .h1 {
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+    margin-bottom: 1rem;
+  }
+
+  .kicker {
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-about {
+    padding: 60px 0;
+  }
+
+  .sec-heading {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+
+  .focus-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .pill {
+    padding: 12px 15px;
+    font-size: 0.85rem;
+  }
+
+  .ignite-layout {
+    gap: 30px;
+  }
+
+  .ignite-stat {
+    font-size: 1.5rem;
+  }
+
+  .ignite-highlight {
+    padding: 20px;
+  }
+
+  .event-card {
+    padding: 25px;
+    border-radius: 16px;
+  }
+
+  .event-card h3 {
+    font-size: 1.5rem !important;
+  }
+
+  .event-card p {
+    font-size: 0.95rem !important;
+  }
+
+  .review-card {
+    padding: 20px;
+  }
+
+  .review-text {
+    font-size: 1.1rem;
+  }
+
+  .final-cta {
+    padding: 60px 0;
+  }
+
+  .final-cta h2 {
+    font-size: 1.75rem;
+  }
+
+  .final-cta p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.8rem;
+  }
+
+  footer {
+    padding: 30px 15px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .navbar-brand {
+    font-size: 1rem;
+  }
+
+  .brand .dot {
+    width: 6px;
+    height: 6px;
+  }
+
+  .h1 {
+    font-size: 1.5rem;
+  }
+
+  .kicker {
+    font-size: 0.7rem;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .sec-heading {
+    font-size: 1.5rem;
+  }
+
+  .lead {
+    font-size: 0.9rem;
+  }
+
+  .ignite-stat {
+    font-size: 1.3rem;
+  }
+
+  .review-text {
+    font-size: 1rem;
+  }
+
+  .final-cta h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Landscape orientation on mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+  .hero {
+    min-height: 100vh;
+    padding: 100px 0 60px;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .tile:hover img {
+    transform: none;
+  }
+
+  .pill:hover {
+    transform: none;
+    background: #f9f9f9;
+    color: inherit;
+    border-color: #eee;
+  }
+
+  .ignite-highlight:hover {
+    transform: none;
+  }
+
+  .btn:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .btn:hover::before {
+    transform: scaleX(0);
+  }
+
+  .btn.ghost:hover {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* Floating Action Buttons */
+.floating-buttons {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 9999;
+}
+
+.floating-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.floating-btn:hover {
+  transform: scale(1.1) translateY(-3px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.floating-btn.whatsapp {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+}
+
+.floating-btn.whatsapp:hover {
+  background: linear-gradient(135deg, #128C7E, #075E54);
+  color: #fff;
+}
+
+.floating-btn.call {
+  background: linear-gradient(135deg, var(--gold-primary), #B4941F);
+}
+
+.floating-btn.call:hover {
+  background: linear-gradient(135deg, #B4941F, #8B7016);
+  color: #fff;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+  }
+
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.floating-btn.whatsapp {
+  animation: pulse 2s infinite;
+}
+
+@media (max-width: 767px) {
+  .floating-buttons {
+    bottom: 20px;
+    right: 20px;
+    gap: 12px;
+  }
+
+  .floating-btn {
+    width: 55px;
+    height: 55px;
+  }
+
+  .floating-btn svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .floating-btn {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .floating-btn:hover {
+    transform: none;
   }
 }

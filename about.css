@@ -300,3 +300,365 @@ footer {
   color: #666;
   border-top: 1px solid #111;
 }
+
+/* ============================================
+   MOBILE RESPONSIVE STYLES
+   ============================================ */
+
+/* Tablet and Below (max-width: 991px) */
+@media (max-width: 991px) {
+  .header {
+    padding: 15px 0;
+  }
+
+  .header.scrolled {
+    padding: 10px 0;
+  }
+
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+
+  .navbar-collapse {
+    background: rgba(5, 5, 5, 0.95);
+    backdrop-filter: blur(20px);
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: var(--glass-border);
+  }
+
+  .navbar-nav {
+    gap: 0 !important;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .navbar-nav .nav-item:last-child .btn {
+    margin-top: 15px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero {
+    height: 70vh;
+    padding-top: 100px;
+  }
+
+  .page-title {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .page-subtitle {
+    font-size: 1rem;
+  }
+
+  .section-white,
+  .section-black {
+    padding: 80px 0;
+  }
+
+  .sec-heading {
+    font-size: 2.25rem;
+    margin-bottom: 20px;
+  }
+
+  .lead-text {
+    font-size: 1rem;
+  }
+
+  .img-frame {
+    margin-top: 30px;
+  }
+
+  .value-card {
+    padding: 30px;
+  }
+
+  .value-icon {
+    font-size: 2.5rem;
+  }
+
+  .value-card h3 {
+    font-size: 1.25rem;
+  }
+
+  .footer-cta {
+    padding: 80px 0;
+  }
+
+  .footer-cta h2 {
+    font-size: 1.75rem !important;
+  }
+}
+
+/* Mobile (max-width: 767px) */
+@media (max-width: 767px) {
+  .hero {
+    height: 60vh;
+    min-height: 400px;
+    padding-top: 80px;
+  }
+
+  .hero-content {
+    padding: 0 15px;
+  }
+
+  .page-title {
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+    margin-bottom: 15px;
+  }
+
+  .page-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+  }
+
+  .section-white,
+  .section-black {
+    padding: 60px 0;
+  }
+
+  .sec-heading {
+    font-size: 1.75rem;
+    margin-bottom: 15px;
+  }
+
+  .sec-heading.text-center {
+    text-align: left !important;
+    width: auto;
+  }
+
+  .lead-text {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+  }
+
+  /* ZigZag layout stacks on mobile */
+  .row.flex-row-reverse {
+    flex-direction: column !important;
+  }
+
+  .img-frame {
+    margin-top: 25px;
+    margin-bottom: 10px;
+  }
+
+  .value-card {
+    padding: 25px 20px;
+    margin-bottom: 15px;
+  }
+
+  .value-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .value-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+  }
+
+  .value-card p {
+    font-size: 0.9rem;
+  }
+
+  .footer-cta {
+    padding: 60px 0;
+  }
+
+  .footer-cta h2 {
+    font-size: 1.5rem !important;
+    margin-bottom: 15px !important;
+  }
+
+  .footer-cta p {
+    font-size: 0.9rem !important;
+    margin-bottom: 20px !important;
+  }
+
+  .btn {
+    padding: 10px 22px;
+    font-size: 0.8rem;
+  }
+
+  footer {
+    padding: 30px 15px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  .brand .dot {
+    width: 6px;
+    height: 6px;
+  }
+
+  .hero {
+    height: 55vh;
+    min-height: 350px;
+  }
+
+  .page-title {
+    font-size: 1.5rem;
+  }
+
+  .page-subtitle {
+    font-size: 0.875rem;
+  }
+
+  .section-white,
+  .section-black {
+    padding: 50px 0;
+  }
+
+  .sec-heading {
+    font-size: 1.5rem;
+  }
+
+  .lead-text {
+    font-size: 0.9rem;
+  }
+
+  .value-card {
+    padding: 20px 15px;
+  }
+
+  .value-icon {
+    font-size: 1.75rem;
+  }
+
+  .value-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .footer-cta h2 {
+    font-size: 1.25rem !important;
+  }
+
+  /* Inline list on philosophy section */
+  ul[style] li {
+    font-size: 0.9rem !important;
+  }
+}
+
+/* Landscape orientation on mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding: 100px 0 60px;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .value-card:hover {
+    transform: none;
+  }
+
+  .img-frame:hover img {
+    transform: none;
+  }
+
+  .btn:hover {
+    background: transparent;
+    color: var(--gold-primary);
+  }
+
+  .btn.ghost:hover {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+  }
+}
+
+/* Floating Action Buttons */
+.floating-buttons {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 9999;
+}
+
+.floating-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.floating-btn:hover {
+  transform: scale(1.1) translateY(-3px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.floating-btn.whatsapp {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  animation: pulse 2s infinite;
+}
+
+.floating-btn.whatsapp:hover {
+  background: linear-gradient(135deg, #128C7E, #075E54);
+  color: #fff;
+}
+
+.floating-btn.call {
+  background: linear-gradient(135deg, var(--gold-primary), #B4941F);
+}
+
+.floating-btn.call:hover {
+  background: linear-gradient(135deg, #B4941F, #8B7016);
+  color: #fff;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+  }
+
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+@media (max-width: 767px) {
+  .floating-buttons {
+    bottom: 20px;
+    right: 20px;
+    gap: 12px;
+  }
+
+  .floating-btn {
+    width: 55px;
+    height: 55px;
+  }
+}
+
+@media (max-width: 480px) {
+  .floating-btn {
+    width: 50px;
+    height: 50px;
+  }
+}
