@@ -493,6 +493,8 @@ h6 {
   color: #000000;
   border: none;
   box-shadow: none;
+  padding: 100px 0;
+  margin-bottom: 0;
 }
 
 .section-reviews .sec-heading {
