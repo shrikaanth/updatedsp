@@ -44,12 +44,13 @@ if (empty($name)) {
     $errors[] = 'Name is required.';
 }
 
-if (empty($email) || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    $errors[] = 'Valid email address is required.';
+if (empty($phone)) {
+    $errors[] = 'Phone number is required.';
 }
 
-if (empty($message)) {
-    $errors[] = 'Message is required.';
+// Optional Email Validation (only if provided)
+if (!empty($email) && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    $errors[] = 'Please enter a valid email address.';
 }
 
 // Check for spam (simple honeypot - add a hidden field named 'website' in form)
@@ -78,10 +79,10 @@ try {
     $stmt = $pdo->prepare($sql);
     $stmt->execute([
         ':name' => $name,
-        ':email' => $email,
+        ':email' => !empty($email) ? $email : '', // Empty string for optional not-null
         ':phone' => $phone,
-        ':subject' => $subject,
-        ':message' => $message,
+        ':subject' => !empty($subject) ? $subject : 'Web Form Inquiry',
+        ':message' => !empty($message) ? $message : '', // Empty string for optional not-null
         ':ip_address' => $ip_address
     ]);
 
